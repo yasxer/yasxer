@@ -1,50 +1,15 @@
 {
   "user": "yasxer",
-  "fetched_at": "2026-12-19T12:26:22.725375Z",
-  "total": 639,
-  "current_streak": 150,
-  "longest_streak": 150,
+  "fetched_at": "2026-12-20T12:32:27.993476Z",
+  "total": 641,
+  "current_streak": 151,
+  "longest_streak": 151,
   "best_day": {
     "date": "2026-10-02",
     "count": 26,
     "level": 4
   },
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 2,
-      "level": 1
-    },
     {
       "date": "2025-12-21",
       "count": 0,
@@ -1862,7 +1827,12 @@
     },
     {
       "date": "2026-12-19",
-      "count": 1,
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-12-20",
+      "count": 3,
       "level": 1
     }
   ]
