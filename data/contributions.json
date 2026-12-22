@@ -1,9 +1,9 @@
 {
   "user": "yasxer",
-  "fetched_at": "2026-12-21T15:41:06.588682Z",
-  "total": 642,
-  "current_streak": 151,
-  "longest_streak": 151,
+  "fetched_at": "2026-12-22T14:16:37.771814Z",
+  "total": 646,
+  "current_streak": 153,
+  "longest_streak": 153,
   "best_day": {
     "date": "2026-10-02",
     "count": 26,
@@ -1837,8 +1837,13 @@
     },
     {
       "date": "2026-12-21",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-22",
+      "count": 3,
+      "level": 1
     }
   ]
 }
